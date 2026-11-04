@@ -1,0 +1,16 @@
+# 上游原版（重新构建时才需要，不入库）
+upstream/
+
+# 运行时状态与日志
+scripts/usage-panel-state.json
+scripts/usage-panel.log
+*.log
+
+# 依赖与临时产物
+node_modules/
+.agent_tmp/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store

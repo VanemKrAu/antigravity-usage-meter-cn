@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "usage-meter",
+  "displayName": "用量面板",
+  "version": "1.0.0",
+  "description": "在聊天顶栏和侧边栏实时显示当前会话的上下文窗口 token 用量与每周限额。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开用量面板",
+    "这个会话的上下文用掉多少了？",
+    "我这周还剩多少用量？"
+  ],
+  "author": {
+    "name": "Olcan Askar"
+  },
+  "repository": "https://github.com/olcanaskar/antigravity-usage-meter",
+  "license": "MIT",
+  "keywords": [
+    "context",
+    "tokens",
+    "usage",
+    "monitor"
+  ]
+}
