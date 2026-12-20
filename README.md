@@ -125,4 +125,4 @@ cd src && zip -r ../dist/usage-meter-cn-v1.0.0.zip usage-meter/
 - 原版：[olcanaskar/antigravity-usage-meter](https://github.com/olcanaskar/antigravity-usage-meter)，作者 Olcan Askar，MIT
 - 汉化与 2.29.0 适配：[VanemKrAu](https://github.com/VanemKrAu)
 
-本项目沿用 MIT 许可证，见 [LICENSE](LICENSE)。
+本项目采用 MITNC-1.0 许可证，见 [LICENSE](LICENSE)。
