@@ -1,5 +1,7 @@
 # Antigravity Usage Meter · 中文版
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 Google Antigravity 的用量面板中文汉化版。显示当前会话的**上下文用量、token 明细、首字延迟、配额倒计时**。
 
 ![预览](preview.png)
