@@ -1,6 +1,10 @@
 # Antigravity Usage Meter · 中文版
 
-[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+<p>
+  <a href="https://github.com/delip/declauded"><img src="https://raw.githubusercontent.com/delip/declauded/main/svg/declauded-large.svg" alt="declauded" height="28"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-dc2626?style=for-the-badge&labelColor=24292f" alt="License: MITNC-1.0" height="28"></a>
+  <img src="https://img.shields.io/badge/Locale-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-0f766e?style=for-the-badge&labelColor=24292f" alt="Locale: 简体中文" height="28">
+</p>
 
 Google Antigravity 的用量面板中文汉化版。显示当前会话的**上下文用量、token 明细、首字延迟、配额倒计时**。
 
